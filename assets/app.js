@@ -50,7 +50,7 @@ const T = {
     },
     code: {
       totals_mismatch: { title: "표의 합계가 열 합과 다름", fix: (d) => `합계 행에 ${NF.format(d.stated)}이라 적혀 있지만 열을 더하면 ${NF.format(d.sum)}입니다. 합계를 ${NF.format(d.sum)}으로 고치거나, 합이 ${NF.format(d.stated)}이 되도록 빠진 행을 채우세요.` },
-      figure_conflict: { title: "같은 항목에 다른 값", fix: (d) => `「${d.noun}」이(가) ${NF.format(d.a)}${d.unit}과 ${NF.format(d.b)}${d.unit}으로 두 번 적혔습니다. 어느 값이 맞는지 정하고 표와 본문을 함께 고치세요.` },
+      figure_conflict: { title: "같은 항목에 다른 값", fix: (d) => `「${d.noun}」에 ${NF.format(d.a)}${d.unit}와 ${NF.format(d.b)}${d.unit}이 함께 적혔습니다. 어느 값이 맞는지 정하고 표와 본문을 함께 고치세요.` },
       term_variant: { title: "용어 표기 변이", fix: (d) => `「${d.a}」와 「${d.b}」가 함께 쓰였습니다. 자모 순서가 뒤바뀐 표기로 보입니다. 하나를 정해 통일하세요.` },
       ref_missing: { title: "정의 없는 참조", fix: (d) => `${kind(d.kind)} ${d.n}을(를) 가리키지만 원고에 그 ${kind(d.kind)}가 없습니다. ${kind(d.kind)} ${d.n}을(를) 넣거나 참조를 지우세요.` },
       ref_unused: { title: "인용되지 않는 정의", fix: (d) => `${kind(d.kind)} ${d.n}은(는) 정의만 있고 본문에서 가리키지 않습니다. 참조를 넣거나 번호를 확인하세요.` },
