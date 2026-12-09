@@ -1,0 +1,27 @@
+{
+  "name": "Proofmark — 원고 정합성 교정대",
+  "short_name": "Proofmark",
+  "description": "표 합계·수치 대조·용어 변이·상호참조·되풀이 문장을 세고 빨간 표시가 붙은 수정본을 만드는 정적 페이지",
+  "lang": "ko",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f2e9",
+  "theme_color": "#22304d",
+  "icons": [
+    {
+      "src": "assets/favicon-32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

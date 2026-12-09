@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Proofmark">
+<rect width="64" height="64" rx="13" fill="#22304d"/>
+<rect x="14" y="16" width="26" height="4" rx="2" fill="#f6f3e9"/>
+<rect x="14" y="25" width="26" height="4" rx="2" fill="#f6f3e9"/>
+<rect x="14" y="34" width="17" height="4" rx="2" fill="#f6f3e9"/>
+<path d="M15 48h14" stroke="#c45c3a" stroke-width="4" stroke-linecap="round"/>
+<path d="M38 40c4-4 8-4 12 0" fill="none" stroke="#c45c3a" stroke-width="4" stroke-linecap="round"/>
+<circle cx="47" cy="49" r="4" fill="#c45c3a"/>
+</svg>
