@@ -483,13 +483,17 @@ export function analyze(text, opts = {}) {
     const dec = String(h.value).split(".")[1];
     if (!dec) continue;
     const k = `${h.unit}::${h.noun}`;
-    if (!decGroups.has(k)) decGroups.set(k, new Set());
-    decGroups.get(k).add(dec.length);
+    if (!decGroups.has(k)) decGroups.set(k, { lens: new Set(), block: h.block });
+    const g = decGroups.get(k);
+    if (!g.lens.has(dec.length)) {
+      g.lens.add(dec.length);
+      g.block = h.block;
+    }
   }
-  for (const [k, set] of decGroups) {
-    if (set.size > 1) {
+  for (const [k, g] of decGroups) {
+    if (g.lens.size > 1) {
       const [unit, noun] = k.split("::");
-      notationIssues.push({ type: "decimal", noun, unit, block: 0 });
+      notationIssues.push({ type: "decimal", noun, unit, block: g.block });
     }
   }
   for (const it of notationIssues.slice(0, 6)) {

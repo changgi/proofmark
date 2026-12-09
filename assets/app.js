@@ -383,7 +383,8 @@ function renderMarked(r) {
     wrap.className = "pm-block";
     const p = document.createElement("p");
     p.className = b.kind === "heading" ? "pm-head" : "pm-para";
-    p.innerHTML = markText(b.text, marks);
+    const shown = b.kind === "heading" ? b.text.replace(/^#{1,6}\s*/, "") : b.text;
+    p.innerHTML = markText(shown, marks);
     wrap.appendChild(p);
     notes.forEach((n) => wrap.appendChild(n));
     box.appendChild(wrap);
